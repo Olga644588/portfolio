@@ -1,0 +1,15 @@
+export default function Toolbar({ filters, selected, onSelectFilter }) {
+  return (
+    <div className="toolbar">
+      {filters.map((filter) => (
+        <button
+          key={filter}
+          className={filter === selected ? "toolbar__btn active" : "toolbar__btn"}
+          onClick={() => onSelectFilter(filter)}
+        >
+          {filter}
+        </button>
+      ))}
+    </div>
+  );
+}
